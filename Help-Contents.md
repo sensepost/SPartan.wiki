@@ -1,5 +1,3 @@
-# Help Contents
-
 * '-u' url (host URL to scan including HTTP/HTTPS")
 * '-c' crawl (crawl the site for links (CTRL-C to stop crawling)")
 * '-f' frontpage ("perform frontpage scans")
