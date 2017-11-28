@@ -15,4 +15,4 @@
 * '-i' ignore-ssl-verification' (Don't attempt to verify SSL certificates as valid before making a request. This is defaulted to false.)<BR>
 
 **Example:**<BR>
-python SPartan.py -u https://www.target.com -f -s --sps -i -v 
+'python SPartan.py -u https://www.target.com -f -s --sps -i -v'
